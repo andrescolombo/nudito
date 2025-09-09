@@ -1,0 +1,20 @@
+# Android/Gradle
+*.iml
+.gradle/
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/workspace.xml
+/.idea/inspectionProfiles
+/build/
+**/build/
+.cxx/
+
+# Log / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Keystore (no subir claves)
+*.jks
+*.keystore
