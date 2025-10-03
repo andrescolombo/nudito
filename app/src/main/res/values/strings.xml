@@ -1,3 +1,32 @@
 <resources>
     <string name="app_name">Nuditos</string>
+    
+    <!-- Strings para la aplicación -->
+    <string name="welcome_message">🎉 ¡Bienvenido a Nuditos!\nToca los interruptores para marcar los productos que necesitas comprar.</string>
+    <string name="instructions">✨ Selecciona los productos que necesitas comprar</string>
+    <string name="clear_button">🗑️ Limpiar</string>
+    <string name="complete_button">✅ Completar compra</string>
+    <string name="share_list">Compartir lista de compras</string>
+    
+    <!-- Mensajes de feedback -->
+    <string name="product_added">✅ %s agregado</string>
+    <string name="product_removed">❌ %s removido</string>
+    <string name="list_cleared">🗑️ Lista limpiada</string>
+    <string name="no_products_selected">ℹ️ No hay productos seleccionados</string>
+    <string name="shopping_completed">🎉 ¡Compra completada! %d productos comprados</string>
+    <string name="select_products_to_share">ℹ️ Selecciona productos para compartir</string>
+    
+    <!-- Estadísticas -->
+    <string name="selected_count">📝 %d seleccionados</string>
+    <string name="total_bought">🛒 %d comprados</string>
+    
+    <!-- Notificaciones -->
+    <string name="notification_title">🛒 Recordatorio de Compras</string>
+    <string name="notification_text">Tienes %d productos en tu lista de Nuditos</string>
+    
+    <!-- Lista compartida -->
+    <string name="shared_list_header">🛒 Mi Lista de Compras - Nuditos</string>
+    <string name="shared_list_separator">═══════════════════════════════</string>
+    <string name="shared_list_total">Total: %d productos</string>
+    <string name="shared_list_footer">📱 Generado con Nuditos</string>
 </resources>

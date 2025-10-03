@@ -13,4 +13,11 @@
     <color name="green_active">#4CAF50</color>
     <color name="green_dark">#388E3C</color>
     <color name="gray_inactive">#9E9E9E</color>
+    
+    <!-- Colores adicionales para Material Design -->
+    <color name="colorSecondary">#FF9800</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSurface">#FAFAFA</color>
+    <color name="colorOnSurface">#212121</color>
+    <color name="colorOutline">#E0E0E0</color>
 </resources>
