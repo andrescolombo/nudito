@@ -1,20 +1,97 @@
-# Android/Gradle
+# Android
 *.iml
-.gradle/
-local.properties
+.gradle
+/local.properties
 /.idea/caches
 /.idea/libraries
+/.idea/modules.xml
 /.idea/workspace.xml
-/.idea/inspectionProfiles
-/build/
-**/build/
+/.idea/vcs.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/gradle.xml
+/.idea/misc.xml
+# Save Project Structure Template
+/.idea/projectTemplate/Android.xml
+# Captures configs and run configurations
+/.idea/deploymentTargetSelector.xml.example
+
+# External native build folder generated in Android Studio 2.2 and later
+.externalNativeBuild
 .cxx/
 
-# Log / OS
-*.log
-.DS_Store
-Thumbs.db
+# Gradle files
+!gradle/wrapper/gradle-wrapper.jar
+/captures
+.capture/
 
-# Keystore (no subir claves)
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log Files
+*.log
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Android Studio captures folder
+captures/
+
+# IntelliJ
+*.iml
+.idea/
+/captures
+/captures/
+
+# Keystore files
+# Uncomment following line if you do want to check-in keystore files
 *.jks
 *.keystore
+
+# Google Services (e.g. APIs or Firebase)
+# google-services.json
+
+# Freeline
+freeline.py
+freeline/
+freeline_project_description.json
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Version control
+vcs.xml
+*.xml
+
+# SDK downloads and installers
+android-sdk/
+cmdline-tools.zip
+platform-tools.zip
+openjdk17-installer.msi
+
+# Batch files for compilation (optional - remove if want to keep)
+build-nuditos.bat
+compilar-nuditos-android-studio.bat
+compile.bat
+download-min-sdk.bat
+ejecutar-compilacion.bat
+fix-android-sdk.bat
+install-java.bat
+reparar-android-sdk.bat
+setup-android-sdk.bat
+verificar-android-studio.bat
+
+# Documentation installers
+instrucciones-android-studio.txt
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
